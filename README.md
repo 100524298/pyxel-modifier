@@ -14,3 +14,11 @@ While the main focus of this project is to create the main tool for image modifi
 ## Open-source
 
 I will keep this tool open-source. This is my first Open-Source project. I will try to keep it as clean as possibe.
+
+### Requirements
+
+The initial requierements for this project are the following:
+
+![first_req](img/req_1.png)
+![first_req](img/req_2.png)
+![first_req](img/req_3.png)
